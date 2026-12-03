@@ -11,8 +11,7 @@ Calculadora financeira em Vue 3 para comparar compras **à vista** versus **parc
 
 - **Demo online:** https://imerlim.github.io/avista-ou-parcelado/
 
-<!-- Substitua pelo screenshot final da interface (ex: docs/preview.png) -->
-> ![Preview da Calculadora](docs/preview.png)
+![Preview da Calculadora](docs/preview.png)
 
 ## Funcionalidades
 
